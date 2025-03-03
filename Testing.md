@@ -22,20 +22,26 @@ Test File Structure:
 Create test files alongside your components (e.g., ComponentName.test.tsx).
 Use describe blocks to group related tests.
 Use it or test blocks for individual test cases.
+
 Rendering Components:
 Import render from @testing-library/react.
 Render the component you want to test within a test case.
 Use screen to query for elements in the rendered component.
+
 Writing Assertions:
 Use expect from Vitest along with matchers from @testing-library/jest-dom (e.g., toBeInTheDocument, toHaveTextContent).
 Assert that elements are rendered correctly, have the expected content, or behave as expected.
+
 Testing User Interactions:
 Use fireEvent from @testing-library/react to simulate user interactions like clicks, changes, and input.
 Use act when updating state after firing an event.
+
 Mocking:
 Mock dependencies (e.g., API calls, custom hooks) to isolate the component being tested.
 Use vi.mock or vi.spyOn from Vitest for mocking.
+
 Testing Asynchronous Operations:
 Use async and await to handle asynchronous code in tests.
 Use waitFor from @testing-library/react to wait for updates to the DOM.
+
 
